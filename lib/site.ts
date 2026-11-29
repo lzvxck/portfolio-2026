@@ -77,6 +77,13 @@ export const papers: Collection = {
         "Past a reviewer's frontier, plausibility can make acceptance favor false claims. A pre-registered test did not find that reversal.",
       href: "https://www.alphaxiv.org/abs/2610.plausibility-trap-anti-informative-review",
     },
+    {
+      title: "A Machine-Checked Counterexample to Jaeger's Modular Orientation Conjecture for k = 3",
+      year: "2026",
+      summary:
+        "A Lean 4 proof that a 12-edge-connected, 13-regular multigraph on 170 vertices has no modulo-7 orientation.",
+      href: "https://www.alphaxiv.org/abs/2611.formal-proof-modular-orientation-counterexample",
+    },
   ],
 };
 
