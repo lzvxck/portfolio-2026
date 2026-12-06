@@ -84,6 +84,13 @@ export const papers: Collection = {
         "A Lean 4 proof that a 12-edge-connected, 13-regular multigraph on 170 vertices has no modulo-7 orientation.",
       href: "https://www.alphaxiv.org/abs/2611.formal-proof-modular-orientation-counterexample",
     },
+    {
+      title: "Coevolution Has a Speed Limit",
+      year: "2026",
+      summary:
+        "When AI uplift hits a skill ceiling, faster AI growth can bring earlier loss of unaided oversight. A pre-registered audit was inconclusive.",
+      href: "https://www.alphaxiv.org/abs/2612.ai-uplift-capability-growth-oversight",
+    },
   ],
 };
 
