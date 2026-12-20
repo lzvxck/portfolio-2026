@@ -91,6 +91,13 @@ export const papers: Collection = {
         "When AI uplift hits a skill ceiling, faster AI growth can bring earlier loss of unaided oversight. A pre-registered audit was inconclusive.",
       href: "https://www.alphaxiv.org/abs/2612.ai-uplift-capability-growth-oversight",
     },
+    {
+      title: "Recurrent-State Dynamics and Trust-Region Anchoring in Hybrid Linear-Attention LLMs Under RLVR",
+      year: "2026",
+      summary:
+        "Across 29 RLVR runs, state anchoring cuts drift 10.5× to 13.7× and runs 16.3% faster than output KL. Stabilized low-LR training stops RULER forgetting.",
+      href: "https://www.alphaxiv.org/abs/2612.recurrent-state-dynamics-trust-region-anchoring-hybrid-rlvr",
+    },
   ],
 };
 
