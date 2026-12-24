@@ -34,10 +34,11 @@ export const work: Collection = {
   title: "Work",
   entries: [
     {
-      title: "seri",
+      title: "Seri Desktop",
       year: "2026",
-      summary: "A cross-platform coding-agent harness, open source, built from scratch.",
-      href: "https://github.com/Seriora-Research/seri-agent",
+      summary:
+        "A local-first desktop AI agent built with Tauri, Rust, and React. Use your own keys, subscriptions, or local models with no account.",
+      href: "https://github.com/Seriora-Research/seri-desk",
     },
     {
       title: "Chainforge",
