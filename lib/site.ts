@@ -18,7 +18,7 @@ export const profile = {
   title: "Software & research engineer",
   place: "Buenos Aires",
   subtitle: "Research and software engineering, self-improving AI agents and training language models.",
-  email: "lioarce1@gmail.com",
+  email: "lionel@larce.work",
 };
 
 export const nav = [
