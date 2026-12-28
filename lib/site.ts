@@ -26,6 +26,8 @@ export const nav = [
   { label: "Papers", href: "#papers" },
   { label: "Lab", href: "https://seriora.ai/" },
   { label: "GitHub", href: "https://github.com/lzvxck" },
+  { label: "alphaXiv", href: "https://www.alphaxiv.org/@lionel-arce" },
+  { label: "Hugging Face", href: "https://huggingface.co/Lzvick" },
   { label: "Email", href: `mailto:${profile.email}` },
 ];
 
